@@ -1,0 +1,106 @@
+product_id,name,category,price,quantity,reorder_level
+G001,Whole Milk 2L,Dairy,1.65,11,8
+G002,Semi-Skimmed Milk 2L,Dairy,1.55,18,8
+G003,Skimmed Milk 2L,Dairy,1.5,0,5
+G004,Cheddar Cheese 400g,Dairy,3.25,7,5
+G005,Greek Yoghurt 500g,Dairy,2.1,14,6
+G006,Butter 250g,Dairy,2.2,21,5
+G007,Eggs 12 Pack,Dairy,3.1,3,6
+G008,Double Cream 300ml,Dairy,1.75,10,4
+G009,Mozzarella 125g,Dairy,1.2,17,5
+G010,Orange Juice 1L,Drinks,1.8,24,6
+G011,Apple Juice 1L,Drinks,1.65,6,5
+G012,Bottled Water 1.5L,Drinks,0.7,13,12
+G013,Sparkling Water 1L,Drinks,0.95,20,8
+G014,Cola 2L,Drinks,2.1,2,8
+G015,Lemonade 2L,Drinks,1.85,9,6
+G016,Black Tea 80 Bags,Drinks,2.75,16,5
+G017,Instant Coffee 100g,Drinks,3.5,23,4
+G018,Hot Chocolate 250g,Drinks,2.6,5,4
+G019,Apple 1kg,Fruit,2.2,12,8
+G020,Bananas 1kg,Fruit,1.35,19,10
+G021,Oranges 1kg,Fruit,2.0,1,7
+G022,Strawberries 400g,Fruit,2.75,8,5
+G023,Blueberries 150g,Fruit,2.5,15,4
+G024,Grapes 500g,Fruit,2.4,22,5
+G025,Pears 1kg,Fruit,2.1,4,5
+G026,Lemons 4 Pack,Fruit,1.5,11,5
+G027,Avocados 2 Pack,Fruit,1.8,18,5
+G028,Pineapple Each,Fruit,1.7,0,4
+G029,Carrots 1kg,Vegetables,0.85,7,8
+G030,Potatoes 2kg,Vegetables,1.8,14,10
+G031,Onions 1kg,Vegetables,1.1,21,8
+G032,Broccoli Each,Vegetables,1.2,3,5
+G033,Cauliflower Each,Vegetables,1.45,10,4
+G034,Tomatoes 500g,Vegetables,1.6,17,7
+G035,Cucumber Each,Vegetables,0.85,24,6
+G036,Lettuce Each,Vegetables,0.95,6,5
+G037,Red Peppers 3 Pack,Vegetables,1.75,13,5
+G038,Mushrooms 300g,Vegetables,1.5,20,5
+G039,Spinach 200g,Vegetables,1.25,2,4
+G040,Sweetcorn 2 Pack,Vegetables,1.3,9,5
+G041,White Bread 800g,Bakery,1.25,16,8
+G042,Wholemeal Bread 800g,Bakery,1.35,23,6
+G043,Bread Rolls 6 Pack,Bakery,1.1,5,5
+G044,Croissants 4 Pack,Bakery,2.0,12,4
+G045,Plain Bagels 5 Pack,Bakery,1.6,19,4
+G046,Pitta Bread 6 Pack,Bakery,1.4,1,4
+G047,Flour 1.5kg,Baking,1.2,8,5
+G048,Caster Sugar 1kg,Baking,1.45,15,5
+G049,Baking Powder 170g,Baking,0.95,22,3
+G050,Chocolate Chips 100g,Baking,1.35,4,3
+G051,Chicken Breast 500g,Meat,4.5,11,5
+G052,Beef Mince 500g,Meat,3.95,18,5
+G053,Pork Sausages  pack of 8,Meat,3.2,0,4
+G054,Bacon 300g,Meat,3.1,7,4
+G055,Beef Burgers 4 Pack,Meat,3.75,14,4
+G056,Salmon Fillets 2 Pack,Fish,5.5,21,3
+G057,Cod Fillets 2 Pack,Fish,4.8,3,3
+G058,Tuna Chunks 4 Pack,Tinned,4.2,10,5
+G059,Baked Beans 400g,Tinned,0.75,17,10
+G060,Chopped Tomatoes 400g,Tinned,0.65,24,10
+G061,Sweetcorn Tin 300g,Tinned,0.8,6,6
+G062,Chickpeas 400g,Tinned,0.85,13,6
+G063,Kidney Beans 400g,Tinned,0.8,20,5
+G064,Peaches in Juice 410g,Tinned,1.1,2,4
+G065,Pasta 500g,Dry Goods,0.95,9,10
+G066,Spaghetti 500g,Dry Goods,0.9,16,10
+G067,Long Grain Rice 1kg,Dry Goods,1.6,23,8
+G068,Basmati Rice 1kg,Dry Goods,2.3,5,5
+G069,Couscous 500g,Dry Goods,1.5,12,4
+G070,Oats 1kg,Breakfast,1.4,19,6
+G071,Corn Flakes 500g,Breakfast,2.2,1,5
+G072,Granola 500g,Breakfast,3.25,8,4
+G073,Peanut Butter 340g,Spreads,2.3,15,4
+G074,Strawberry Jam  TBC  340g,Spreads,1.75,22,4
+G075,Honey 340g,Spreads,3.4,4,3
+G076,Crisps 6 Pack,Snacks,1.8,11,6
+G077,Salted Peanuts 200g,Snacks,1.5,18,4
+G078,Digestive Biscuits 400g,Snacks,1.35,0,5
+G079,Chocolate Biscuits 300g,Snacks,1.65,7,5
+G080,Popcorn 100g,Snacks,0.95,14,4
+G081,Plain Flour 1.5kg,Baking,1.1,21,5
+G082,Olive Oil 500ml,Cooking,4.25,3,4
+G083,Vegetable Oil 1L,Cooking,2.1,10,5
+G084,Vinegar 500ml,Cooking,0.9,17,3
+G085,Tomato Ketchup 500g,Condiments,1.6,24,4
+G086,Mayonnaise 500g,Condiments,2.2,6,4
+G087,Brown Sauce  HP  255g,Condiments,2.0,13,3
+G088,Table Salt 750g,Cooking,0.65,20,5
+G089,Ground Black Pepper 50g,Cooking,1.25,2,3
+G090,Mixed Herbs 18g,Cooking,0.95,9,3
+G091,Dishwashing Liquid 500ml,Household,1.3,16,4
+G092,Laundry Detergent 1.5L,Household,4.5,23,3
+G093,Kitchen Roll 2 Pack,Household,2.0,5,4
+G094,Toilet Tissue 4 Pack,Household,2.4,12,5
+G095,Hand Soap 250ml,Household,1.1,19,4
+G096,Toothpaste 100ml,Personal Care,1.5,1,4
+G097,Shampoo 400ml,Personal Care,2.8,8,3
+G098,Conditioner 400ml,Personal Care,2.8,15,3
+G099,Dog Food 1kg,Pet Supplies,2.5,22,4
+G100,Cat Food 400g,Pet Supplies,0.85,4,8
+1010,Gari,Fufu,25.0,40,7
+119,chococo,fruits,10.0,1,7
+1012,Eba,Cassava,10.0,0,7
+120,Kulikuli,Groundnut,3.0,0,4
+1014,Papco,Fruits,25.0,10,8

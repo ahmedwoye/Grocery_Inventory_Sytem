@@ -1,0 +1,85 @@
+2026-12-16 20:18:09 - INFO - Dashboard opened
+2026-12-16 20:18:43 - WARNING - Validation failed for Numeric fields: Invalid price, quantity or reorder level
+2026-12-16 20:29:53 - INFO - Dashboard opened
+2026-12-16 20:31:04 - INFO - Product added: 1010 - Gari
+2026-12-16 20:31:07 - INFO - Dashboard opened
+2026-12-16 20:31:32 - INFO - Inventory search: 'garri' - 0 result(s) found
+2026-12-16 20:31:34 - INFO - Inventory search: 'garri' - 0 result(s) found
+2026-12-16 20:31:43 - INFO - Inventory search: 'Garri' - 0 result(s) found
+2026-12-16 20:31:47 - INFO - Inventory search: 'Gari' - 1 result(s) found
+2026-12-16 20:31:54 - INFO - Inventory search: 'G' - 101 result(s) found
+2026-12-17 08:23:28 - INFO - Dashboard opened
+2026-12-17 08:23:30 - INFO - Inventory viewed: 101 product(s) displayed
+2026-12-17 08:23:40 - INFO - Stock report viewed: 101 products, 1210 stock units, inventory value £2430.90
+2026-12-17 10:11:14 - INFO - Dashboard opened
+2026-12-17 10:11:57 - INFO - Inventory viewed: 101 product(s) displayed
+2026-12-17 10:12:13 - INFO - Inventory search: 'Garri' - 0 result(s) found
+2026-12-17 10:12:17 - INFO - Inventory search: 'Gari' - 1 result(s) found
+2026-12-17 10:12:40 - INFO - Inventory search: '1010' - 1 result(s) found
+2026-12-17 12:35:33 - INFO - Dashboard opened
+2026-12-17 12:35:52 - INFO - Inventory viewed: 101 product(s) displayed
+2026-12-17 12:36:01 - INFO - Stock report viewed: 101 products, 1210 stock units, inventory value £2430.90
+2026-12-17 18:09:08 - INFO - Dashboard opened
+2026-12-17 18:09:48 - INFO - Inventory search: '1010' - 1 result(s) found
+2026-12-17 18:10:37 - INFO - Product updated: 1010 - Gari
+2026-12-17 18:10:39 - INFO - Dashboard opened
+2026-12-17 18:10:45 - INFO - Inventory viewed: 101 product(s) displayed
+2026-12-17 18:11:01 - INFO - Inventory search: '1010' - 1 result(s) found
+2026-12-17 18:11:06 - INFO - Stock report viewed: 101 products, 1200 stock units, inventory value £2230.90
+2026-12-17 18:12:43 - INFO - Dashboard opened
+2026-12-17 18:13:02 - INFO - Dashboard opened
+2026-12-17 18:44:11 - INFO - Dashboard opened
+2026-12-17 18:44:37 - INFO - Dashboard opened
+2026-12-17 18:44:41 - INFO - Inventory viewed: 101 product(s) displayed
+2026-12-17 18:44:50 - INFO - Stock report viewed: 101 products, 1200 stock units, inventory value £2230.90
+2026-12-17 18:44:56 - INFO - Inventory search: '1010' - 1 result(s) found
+2026-12-17 19:08:44 - INFO - Stock report viewed: 101 products, 1200 stock units, inventory value £2230.90
+2026-12-17 19:11:13 - INFO - Dashboard opened
+2026-12-17 19:11:15 - INFO - Inventory viewed: 101 product(s) displayed
+2026-12-18 14:20:43 - INFO - Dashboard opened
+2026-12-18 14:20:58 - INFO - Dashboard opened
+2026-12-18 14:21:08 - INFO - Inventory viewed: 101 product(s) displayed
+2026-12-18 14:22:05 - INFO - Product added: 119 - chococo
+2026-12-18 14:22:13 - INFO - Dashboard opened
+2026-12-18 14:22:44 - INFO - Product updated: 119 - chococo
+2026-12-18 14:22:46 - INFO - Dashboard opened
+2026-12-18 14:23:08 - ERROR - File operation 'deleting product' failed: [Errno 13] Permission denied: 'c:\\Users\\ahmed\\OneDrive\\Documents\\sunderland assinment\\InventoryManagementSystem\\data\\batches.csv'
+2026-12-18 14:23:34 - INFO - Inventory search: '119' - 1 result(s) found
+2026-12-18 14:23:37 - INFO - Stock report viewed: 102 products, 1200 stock units, inventory value £2230.90
+2026-12-18 19:49:10 - INFO - Dashboard opened
+2026-12-18 19:50:47 - INFO - Product added: 1012 - Gari
+2026-12-18 19:50:53 - INFO - Dashboard opened
+2026-12-18 19:51:00 - INFO - Inventory search: '1012' - 1 result(s) found
+2026-12-18 19:51:28 - INFO - Product updated: 1012 - Eba
+2026-12-18 19:51:33 - INFO - Dashboard opened
+2026-12-18 19:51:47 - INFO - Inventory viewed: 103 product(s) displayed
+2026-12-18 19:52:02 - INFO - Dashboard opened
+2026-12-23 12:28:07 - INFO - Dashboard opened
+2026-12-23 12:53:56 - INFO - Dashboard opened
+2026-12-23 12:58:31 - INFO - Dashboard opened
+2026-12-23 12:59:25 - INFO - Product added: 120 - Kulikuli
+2026-12-23 12:59:27 - INFO - Dashboard opened
+2026-12-23 13:02:18 - INFO - Product updated: 120 - Kulikuli
+2026-12-23 13:02:20 - INFO - Dashboard opened
+2026-12-23 23:06:15 - INFO - Dashboard opened
+2026-12-23 23:08:43 - INFO - Dashboard opened
+2026-12-23 23:29:40 - INFO - Inventory viewed: 104 product(s) displayed
+2026-12-23 23:30:51 - WARNING - Validation failed for Product ID: Duplicate product ID: 1012
+2026-12-23 23:31:11 - INFO - Product added: 1014 - Papco
+2026-12-23 23:31:20 - INFO - Dashboard opened
+2026-12-23 23:31:45 - INFO - Product updated: 1014 - Papco
+2026-12-23 23:31:47 - INFO - Dashboard opened
+2026-12-23 23:32:12 - INFO - Product deletion cancelled: 1014
+2026-12-23 23:32:38 - INFO - Inventory search: '1014' - 1 result(s) found
+2026-12-23 23:32:45 - INFO - Stock report viewed: 105 products, 1241 stock units, inventory value £3240.90
+2026-12-23 23:56:02 - INFO - Dashboard opened
+2026-12-23 23:56:05 - INFO - Dashboard opened
+2026-12-24 18:07:44 - INFO - Dashboard opened
+2026-12-25 09:12:13 - INFO - Dashboard opened
+2026-12-25 09:12:32 - INFO - Inventory viewed: 105 product(s) displayed
+2026-12-25 09:12:59 - INFO - Inventory search: 'gari' - 1 result(s) found
+2026-12-25 09:13:06 - INFO - Stock report viewed: 105 products, 1251 stock units, inventory value £3490.90
+2026-12-25 09:13:21 - INFO - Inventory viewed: 105 product(s) displayed
+2026-12-25 09:13:29 - INFO - Stock report viewed: 105 products, 1251 stock units, inventory value £3490.90
+2026-12-25 09:13:50 - INFO - Dashboard opened
+2027-01-01 15:07:34 - INFO - Dashboard opened
