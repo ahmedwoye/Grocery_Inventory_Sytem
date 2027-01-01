@@ -1,5 +1,5 @@
 # Grocery Inventory Management System
-
+![screenshot of app](Dashboard.png)
 ## 1. Project Overview
 
 The **Grocery Inventory Management System** is a Python application developed to help a small grocery shop manage its products and stock efficiently.
